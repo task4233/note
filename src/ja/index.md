@@ -27,6 +27,10 @@ Identity Platform Team / Go, Kubernetes
 Shisho Cloud, Takumi / Go, Kubernetes
 
 ## Publication
+- 2026年11月  
+**[Phished, Not Finished: Lifecycle-Wide Account Takeover Detection and Response](https://www.avtokyo.org/avtokyo2026/speakers#h.13f0e3ef2dff9115_20)**  
+AVTOKYO 2026
+
 - 2026年4月  
 **[複数シャードに対する接続をType Parameterで管理する](https://techbookfest.org/product/i531CarUdzN53XMZbAkQJs)**  
 技術書典20（Unleash Mercari Tech! vol.8 第4章）
